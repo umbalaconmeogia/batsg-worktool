@@ -2,18 +2,18 @@
 # Check the Slack tokens stored in an env file: whom they belong to and which
 # scopes they carry. Never prints the tokens themselves.
 #
-# Usage:  bash check-token.sh <env-file>
-#         e.g. bash check-token.sh ~/.batsg-connections-secrets/connections/<owner>/slack/.env
+# Usage:  bash check-token.sh [env-file]
+#         env-file defaults to .env next to this script.
 #         The file may define SLACK_USER_TOKEN and/or SLACK_BOT_TOKEN.
 # Needs:  curl, jq
 # Guide:  README.md (Step 5)
 set -euo pipefail
 
-if [ $# -ne 1 ]; then
-  echo "Usage: $0 <env-file>" >&2
+if [ $# -gt 1 ]; then
+  echo "Usage: $0 [env-file]" >&2
   exit 2
 fi
-env_file="$1"
+env_file="${1:-$(dirname "$0")/.env}"
 if [ ! -f "$env_file" ]; then
   echo "Not found: $env_file" >&2
   exit 1
