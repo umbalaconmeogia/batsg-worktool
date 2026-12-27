@@ -10,7 +10,7 @@ Tiền tố `[NEW]` là status hiện tại của ticket trên Redmine. Mỗi ng
 
 Ticket đứng tên (author) chính người tạo — app match email Slack ↔ email Redmine và impersonate qua header `X-Redmine-Switch-User`; không match được (hoặc người đó thiếu quyền) thì ticket đứng tên user của API key.
 
-Spec chi tiết: [docs/spec.md](../../docs/spec.md).
+Spec chi tiết: [specification.md](specification.md).
 
 ## Kiến trúc
 
@@ -248,4 +248,4 @@ Lưu ý:
 - Slack chỉ cho app sửa message do chính app post, nên status chỉ tự cập nhật trên message của bot. Message người viết có link Redmine thì dùng shortcut Check Redmine status, bot trả lời status trong thread.
 - Dropdown Project liệt kê mọi project active mà API key thấy được, không lọc theo quyền của người tạo; chọn project mình không phải member thì ticket đứng tên user của API key (fallback impersonation).
 
-Hướng mở rộng: xem mục 9 trong [docs/spec.md](../../docs/spec.md).
+Hướng mở rộng: xem mục 9 trong [specification.md](specification.md).

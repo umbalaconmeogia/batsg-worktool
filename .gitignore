@@ -6,6 +6,9 @@ src/slack-redmine/slack-redmine-mapping.csv.tmp
 src/slack-redmine/posted-messages.csv
 src/slack-redmine/posted-messages.csv.tmp
 
+# Log của tar-backup (chứa tên file, folder thật)
+src/tar-backup/state/
+
 # Python
 __pycache__/
 *.pyc

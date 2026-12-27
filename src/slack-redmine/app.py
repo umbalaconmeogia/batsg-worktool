@@ -10,7 +10,7 @@ Flow:
    is posted back into the message's thread. Optionally the channel -> project
    mapping is saved (slack-redmine-mapping.csv) for next time.
 
-See docs/spec.md for the full specification.
+See specification.md for the full specification.
 """
 
 import csv
